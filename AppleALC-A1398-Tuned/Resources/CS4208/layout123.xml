@@ -12,7 +12,7 @@
 			<dict>
 				<key>AnalogueSupply</key>
 				<integer>5</integer>
-				<key>USDFETControl</key>					<!-- <rdar://14637253> -->
+				<key>USDFETControl</key>
 				<dict>
 					<key>AmpPostDelay</key>
 					<integer>0</integer>
@@ -21,7 +21,7 @@
 					<key>DfetGPIO</key>
 					<integer>5</integer>
 				</dict>
-				<key>CHDFETControl</key>					<!-- <rdar://14637253> -->
+				<key>CHDFETControl</key>
 				<dict>
 					<key>AmpPostDelay</key>
 					<integer>0</integer>
@@ -36,7 +36,7 @@
 				<key>HeadsetRetryTimeout</key>
 				<integer>250</integer>
 				<key>JackConfig1</key>
-				<integer>17555</integer>					<!-- <rdar://13311577> -->
+				<integer>17555</integer>
 				<key>JackConfig2</key>
 				<integer>6931</integer>
 				<key>MikeyDetectDelay</key>
@@ -51,10 +51,10 @@
 			</dict>
 			<key>Headphone</key>
 			<dict>
-				<key>Headset_dBV</key>						<!-- <rdar://13905944> -->
+				<key>Headset_dBV</key>
 				<integer>-1069547520</integer>
-				<key>DefaultVolume</key>					<!-- <rdar://12958073> -->
-				<integer>4292870144</integer>				
+				<key>DefaultVolume</key>
+				<integer>4292870144</integer>
 			</dict>
 			<key>Inputs</key>
 			<array>
@@ -67,44 +67,42 @@
 				<integer>12</integer>
 				<key>AmpPreDelay</key>
 				<integer>75</integer>
-				<key>DefaultVolume</key>					<!-- <rdar://12958073> -->
+				<key>DefaultVolume</key>
 				<integer>4294180864</integer>
 				<key>MaximumBootBeepValue</key>
-				<integer>95</integer>						<!-- <rdar://13311577> -->
+				<integer>95</integer>
 				<key>MuteGPIO</key>
 				<integer>0</integer>
-                <key>Vendors</key>
-                <dict>
+				<key>Vendors</key>
+				<dict>
 					<key>Speaker</key>
 					<array>
 						<dict>
 							<key>Vendor</key>
-							<integer>786432</integer>       <!-- Speaker device specific ID 0xc0000 Merry -->
+							<integer>786432</integer>
 							<key>HardwareID</key>
-							<integer>0</integer>            <!-- HW speaker detect pin sense low -->
+							<integer>0</integer>
 						</dict>
 						<dict>
 							<key>Vendor</key>
-							<integer>262144</integer>       <!-- Speaker device specific ID 0x40000 FG -->
+							<integer>262144</integer>
 							<key>HardwareID</key>
-							<integer>1</integer>            <!-- HW speaker detect pin sense high -->
+							<integer>1</integer>
 						</dict>
 					</array>
 				</dict>
-                <key>SignalProcessingIDs</key>
-                <dict>
-                    <key>786432</key>   	<!-- device composite number speaker for Merry =  0x000C0000 -->
-                    <integer>0</integer>	<!--  EQ 1 -->
-                    <key>262144</key>		<!-- device composite number speaker for FG = 0x00040000 -->
-                    <integer>0</integer>	<!--  EQ 2-->
-                    <key>16711680</key>     <!-- default EQ when speaker mis-match occurs -->
-                    <integer>0</integer>    <!--  EQ 1 -->
-                </dict>
+				<key>SignalProcessingIDs</key>
+				<dict>
+					<key>786432</key>
+					<integer>0</integer>
+					<key>262144</key>
+					<integer>0</integer>
+					<key>16711680</key>
+					<integer>0</integer>
+				</dict>
 				<key>SignalProcessing</key>
-                <array>
+				<array>
 					<dict>
-						<!-- Merry -->
-						<!-- Created with DGB version: 1.9.23 by Bob Windel On: 09/18/2013 11:46AM, <rdar://12959245> -->
 						<key>SoftwareDSP</key>
 						<dict>
 							<key>DspFunction0</key>
@@ -136,7 +134,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1109917696</integer>
+											<integer>1108344832</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -152,7 +150,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1109917696</integer>
+											<integer>1108344832</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -161,8 +159,7 @@
 									</array>
 								</dict>
 								<key>PatchbayInfo</key>
-								<dict>
-								</dict>
+								<dict/>
 							</dict>
 							<key>DspFunction1</key>
 							<dict>
@@ -634,11 +631,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1126498304</integer>
+											<integer>1117126656</integer>
 											<key>7</key>
-											<integer>1083355588</integer>
+											<integer>1068708659</integer>
 											<key>8</key>
-											<integer>0</integer>
+											<integer>1080033280</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -666,11 +663,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1121058816</integer>
+											<integer>1121976320</integer>
 											<key>7</key>
-											<integer>1068708659</integer>
+											<integer>1068289229</integer>
 											<key>8</key>
-											<integer>1080033280</integer>
+											<integer>1084227584</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -890,11 +887,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1126498304</integer>
+											<integer>1117126656</integer>
 											<key>7</key>
-											<integer>1083355588</integer>
+											<integer>1068708659</integer>
 											<key>8</key>
-											<integer>0</integer>
+											<integer>1080033280</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -922,11 +919,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1121058816</integer>
+											<integer>1121976320</integer>
 											<key>7</key>
-											<integer>1068708659</integer>
+											<integer>1068289229</integer>
 											<key>8</key>
-											<integer>1080033280</integer>
+											<integer>1084227584</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1078,8 +1075,7 @@
 									<integer>7</integer>
 								</dict>
 								<key>ParameterInfo</key>
-								<dict>
-								</dict>
+								<dict/>
 								<key>PatchbayInfo</key>
 								<dict>
 									<key>InputPort0</key>
@@ -1133,13 +1129,125 @@
 											<key>4</key>
 											<integer>0</integer>
 											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1150271488</integer>
+											<key>7</key>
+											<integer>1060437492</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>1</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1148846080</integer>
+											<integer>1156825088</integer>
 											<key>7</key>
-											<integer>1065353216</integer>
+											<integer>1077852242</integer>
 											<key>8</key>
+											<integer>-1056440320</integer>
+										</dict>
+										<dict>
+											<key>2</key>
 											<integer>0</integer>
+											<key>3</key>
+											<integer>2</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1179533312</integer>
+											<key>7</key>
+											<integer>1077747384</integer>
+											<key>8</key>
+											<integer>-1056440320</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>3</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1160380416</integer>
+											<key>7</key>
+											<integer>1076707197</integer>
+											<key>8</key>
+											<integer>-1067450368</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>4</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1167089664</integer>
+											<key>7</key>
+											<integer>1087268454</integer>
+											<key>8</key>
+											<integer>-1071644672</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>5</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1177126912</integer>
+											<key>7</key>
+											<integer>1082549862</integer>
+											<key>8</key>
+											<integer>-1069547520</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>6</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1173313536</integer>
+											<key>7</key>
+											<integer>1071242019</integer>
+											<key>8</key>
+											<integer>-1069547520</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>8</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1143111680</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1149,13 +1257,125 @@
 											<key>4</key>
 											<integer>0</integer>
 											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1150271488</integer>
+											<key>7</key>
+											<integer>1060437492</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>1</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1148846080</integer>
+											<integer>1156825088</integer>
 											<key>7</key>
-											<integer>1065353216</integer>
+											<integer>1077852242</integer>
 											<key>8</key>
+											<integer>-1056440320</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>2</integer>
+											<key>4</key>
 											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1179533312</integer>
+											<key>7</key>
+											<integer>1077747384</integer>
+											<key>8</key>
+											<integer>-1056440320</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>3</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1160380416</integer>
+											<key>7</key>
+											<integer>1076707197</integer>
+											<key>8</key>
+											<integer>-1067450368</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>4</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1167089664</integer>
+											<key>7</key>
+											<integer>1087268454</integer>
+											<key>8</key>
+											<integer>-1071644672</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>5</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1177126912</integer>
+											<key>7</key>
+											<integer>1082549862</integer>
+											<key>8</key>
+											<integer>-1069547520</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>6</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>4</integer>
+											<key>6</key>
+											<integer>1173313536</integer>
+											<key>7</key>
+											<integer>1071242019</integer>
+											<key>8</key>
+											<integer>-1069547520</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>8</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1143111680</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
 										</dict>
 									</array>
 								</dict>
@@ -1997,19 +2217,17 @@
 								</dict>
 							</dict>
 						</dict>
-					</dict>											
+					</dict>
 				</array>
 			</dict>
-            <key>Mic</key>
-            <dict>
+			<key>Mic</key>
+			<dict>
 				<key>NumOfIntMics</key>
 				<integer>2</integer>
 				<key>SignalProcessing</key>
 				<dict>
 					<key>SoftwareDSP</key>
 					<dict>
-						<!-- Created with DGB version: 1.9.22 by Mike Mckenna On: 08/07/2013 10:30AM -->
-						<!-- <rdar://12958076> -->
 						<key>DspFunction0</key>
 						<dict>
 							<key>FunctionInfo</key>
@@ -2035,8 +2253,7 @@
 								<integer>0</integer>
 							</dict>
 							<key>PatchbayInfo</key>
-							<dict>
-							</dict>
+							<dict/>
 						</dict>
 						<key>DspFunction1</key>
 						<dict>
@@ -2058,7 +2275,7 @@
 								<key>8</key>
 								<integer>1</integer>
 								<key>11</key>
-								<integer>-1049624576</integer>	<!-- <rdar://12047715> -->
+								<integer>-1049624576</integer>
 								<key>9</key>
 								<integer>15</integer>
 								<key>1</key>
@@ -2096,8 +2313,6 @@
 								</dict>
 							</dict>
 						</dict>
-						<!-- Created with DGB version: 1.9.22 by Justin Crosby On: 08/08/2013 11:14AM -->
-						<!-- <rdar://12958068> Prelim Mic EQ 1 -->
 						<key>DspFunction2</key>
 						<dict>
 							<key>FunctionInfo</key>
@@ -2450,35 +2665,57 @@
 								<integer>0</integer>
 								<key>1</key>
 								<integer>0</integer>
-								<key>6</key>									<!--<rdar://12958068> 08/08/13, J.C -->
+								<key>6</key>
 								<integer>1</integer>
 								<key>4</key>
-								<integer>1019295360</integer>					<!--<rdar://12958068> 08/08/13, J.C -->
+								<integer>1019295360</integer>
 								<key>2</key>
 								<integer>1</integer>
-								<key>5</key>									<!-- <rdar://12958067> 08/06/13, J.C. -->
-								<data>nKyBwojkc8IQvYXCFoqNwgDMkMKOC5PC
-									  opeUwqK/lcI0dJbC4NeWwvLelsLCCJfC
-									  HnqXwjfNl8LEBZjC7eeXwp7rl8Jm15fC
-									  bquXwhSyl8LO5ZfCcPOXwj+7l8IQgZfC
-									  VXOXwjqJl8IWapfCpjOXwjDllsIrXJbC
-									  pBKWwrB/lcLO+ZTCs0GUwog/k8IY+pHC
-									  1g6Swk9QkcLcUo/CPHGNwlrejMLMYI3C
-									  ElWOwmIej8L6FZDCKhOSws4alMIIlJXC
-									  FIWWwl4pl8K88JfCQl6YwtxEmMKgTpjC
-									  XYKYwmjxmMK8A5nC8BGZwmhomcKFn5nC
-									  xKGZwpWpmcLUnpnCqWyZwiL/mMJ2lZjC
-									  YqiYwgSLmMJov5jCgAaZwojPmMLzZJjC
-									  gB6YwoQnmMKOS5jCsUGYwiBhmMK0SpjC
-									  zE6YwjQ7mMKh3ZfCDnOXwjhel8K2tZfC
-									  /weYwg5FmMLYBpjCY9GXwvzIl8JRw5fC
-									  MtiXwpNsl8IaKpfCw/qWwmpMl8KdW5fC
-									  rFGXwh9cl8KcB5fC0GKWwiamlcJCOpXC
-									  F0uVwiq1lcKG8ZXCngCWwmQslsLABpbC
-									  lqqVwpqMlcIgmZXCt7mVwkaVlcKeEZXC
-									  zqOUwjxslMJmWpTC6s2TwqFGk8JzU5PC
-									  LkuTwjA6k8JGAZPC7oSSwsKhksKS7ZLC
-									  /E+Twof6k8Ks/qHC
+								<key>5</key>
+								<data>
+								nKyBwojkc8IQvYXC
+								FoqNwgDMkMKOC5PC
+								opeUwqK/lcI0dJbC
+								4NeWwvLelsLCCJfC
+								HnqXwjfNl8LEBZjC
+								7eeXwp7rl8Jm15fC
+								bquXwhSyl8LO5ZfC
+								cPOXwj+7l8IQgZfC
+								VXOXwjqJl8IWapfC
+								pjOXwjDllsIrXJbC
+								pBKWwrB/lcLO+ZTC
+								s0GUwog/k8IY+pHC
+								1g6Swk9QkcLcUo/C
+								PHGNwlrejMLMYI3C
+								ElWOwmIej8L6FZDC
+								KhOSws4alMIIlJXC
+								FIWWwl4pl8K88JfC
+								Ql6YwtxEmMKgTpjC
+								XYKYwmjxmMK8A5nC
+								8BGZwmhomcKFn5nC
+								xKGZwpWpmcLUnpnC
+								qWyZwiL/mMJ2lZjC
+								YqiYwgSLmMJov5jC
+								gAaZwojPmMLzZJjC
+								gB6YwoQnmMKOS5jC
+								sUGYwiBhmMK0SpjC
+								zE6YwjQ7mMKh3ZfC
+								DnOXwjhel8K2tZfC
+								/weYwg5FmMLYBpjC
+								Y9GXwvzIl8JRw5fC
+								MtiXwpNsl8IaKpfC
+								w/qWwmpMl8KdW5fC
+								rFGXwh9cl8KcB5fC
+								0GKWwiamlcJCOpXC
+								F0uVwiq1lcKG8ZXC
+								ngCWwmQslsLABpbC
+								lqqVwpqMlcIgmZXC
+								t7mVwkaVlcKeEZXC
+								zqOUwjxslMJmWpTC
+								6s2TwqFGk8JzU5PC
+								LkuTwjA6k8JGAZPC
+								7oSSwsKhksKS7ZLC
+								/E+Twof6k8Ks/qHC
 								</data>
 							</dict>
 							<key>PatchbayInfo</key>
@@ -2507,8 +2744,6 @@
 								</dict>
 							</dict>
 						</dict>
-						<!-- Created with DGB version: 1.9.22 by Mike Mckenna On: 08/07/2013 10:30AM -->
-						<!-- <rdar://12958067> -->
 						<key>DspFunction4</key>
 						<dict>
 							<key>FunctionInfo</key>

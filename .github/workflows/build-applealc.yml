@@ -23,6 +23,15 @@ jobs:
         with:
           repository: acidanthera/MacKernelSDK
           path: AppleALC-A1398-Tuned/MacKernelSDK
+      - name: Select Xcode with Python3
+        run: |
+          for x in /Applications/Xcode_16*.app /Applications/Xcode_15*.app /Applications/Xcode*.app; do
+            if [ -x "$x/Contents/Developer/usr/bin/python3" ]; then
+              sudo xcode-select -s "$x/Contents/Developer"
+              echo "Selected $x"
+              break
+            fi
+          done
       - name: CI Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1

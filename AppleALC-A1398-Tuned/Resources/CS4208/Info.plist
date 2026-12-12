@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>Author</key>
-	<string>Custom A1398 DSP Tuned</string>
+	<string>Custom A1398/A1502 DSP Tuned</string>
 	<key>CodecID</key>
 	<integer>16904</integer>
 	<key>CodecName</key>
@@ -19,6 +19,14 @@
 				<integer>128</integer>
 				<key>Path</key>
 				<string>layout128.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Cirrus Logic CS4208 - MacBookPro12,1 Layout 123 Tuned</string>
+				<key>Id</key>
+				<integer>123</integer>
+				<key>Path</key>
+				<string>layout123.xml.zlib</string>
 			</dict>
 		</array>
 		<key>Platforms</key>

@@ -1,0 +1,38 @@
+name: Build AppleALC
+
+on:
+  push:
+  workflow_dispatch:
+
+env:
+  PROJECT_TYPE: KEXT
+  ACID32: 1
+
+jobs:
+  build:
+    name: Build
+    runs-on: macos-latest
+    env:
+      JOB_TYPE: BUILD
+    defaults:
+      run:
+        working-directory: AppleALC-A1398-Tuned
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: acidanthera/MacKernelSDK
+          path: AppleALC-A1398-Tuned/MacKernelSDK
+      - name: CI Bootstrap
+        run: |
+          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1
+      - name: Lilu Bootstrap
+        run: |
+          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
+      - name: Build Release
+        run: xcodebuild -jobs 1 -configuration Release -arch ACID32 -arch x86_64
+      - name: Upload to Artifacts
+        uses: actions/upload-artifact@v5
+        with:
+          name: AppleALC-Tuned-Release
+          path: AppleALC-A1398-Tuned/build/*/*.zip

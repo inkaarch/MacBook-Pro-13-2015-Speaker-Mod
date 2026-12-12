@@ -11,7 +11,7 @@ env:
 jobs:
   build:
     name: Build
-    runs-on: macos-15-intel
+    runs-on: macos-latest
     env:
       JOB_TYPE: BUILD
     defaults:
@@ -23,12 +23,6 @@ jobs:
         with:
           repository: acidanthera/MacKernelSDK
           path: AppleALC-A1398-Tuned/MacKernelSDK
-      - name: Fix Xcode Python3
-        run: |
-          PY3=$(command -v python3 || ls /Library/Frameworks/Python.framework/Versions/*/bin/python3 | head -n 1)
-          echo "Found python3: $PY3"
-          sudo mkdir -p "$(xcode-select -p)/usr/bin"
-          sudo ln -sf "$PY3" "$(xcode-select -p)/usr/bin/python3"
       - name: CI Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1

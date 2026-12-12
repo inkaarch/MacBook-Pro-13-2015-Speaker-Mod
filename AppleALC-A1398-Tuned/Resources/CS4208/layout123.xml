@@ -134,7 +134,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1106247680</integer>
+											<integer>1110441984</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -150,7 +150,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1106247680</integer>
+											<integer>1110441984</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -392,11 +392,11 @@
 									<key>18</key>
 									<integer>1</integer>
 									<key>10</key>
-									<integer>1151090688</integer>
+									<integer>1123024896</integer>
 									<key>19</key>
 									<integer>1</integer>
 									<key>11</key>
-									<integer>-1047527424</integer>
+									<integer>-1048576000</integer>
 									<key>12</key>
 									<integer>1068708659</integer>
 									<key>1</key>
@@ -404,7 +404,7 @@
 									<key>20</key>
 									<integer>1</integer>
 									<key>2</key>
-									<integer>1137180672</integer>
+									<integer>1134559232</integer>
 									<key>13</key>
 									<integer>1103101952</integer>
 									<key>3</key>
@@ -414,9 +414,9 @@
 									<key>14</key>
 									<integer>-1044381696</integer>
 									<key>4</key>
-									<integer>-1047527424</integer>
+									<integer>-1044381696</integer>
 									<key>5</key>
-									<integer>1077936128</integer>
+									<integer>1087373312</integer>
 									<key>15</key>
 									<integer>1086324736</integer>
 									<key>6</key>
@@ -430,7 +430,7 @@
 									<key>17</key>
 									<integer>1151090688</integer>
 									<key>9</key>
-									<integer>1112014848</integer>
+									<integer>1084227584</integer>
 								</dict>
 								<key>PatchbayInfo</key>
 								<dict>
@@ -1466,11 +1466,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1117782016</integer>
+											<integer>1117257728</integer>
 											<key>7</key>
 											<integer>1066192077</integer>
 											<key>8</key>
-											<integer>1097859072</integer>
+											<integer>1096810496</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1484,9 +1484,9 @@
 											<key>6</key>
 											<integer>1128792064</integer>
 											<key>7</key>
-											<integer>1059481190</integer>
+											<integer>1060320051</integer>
 											<key>8</key>
-											<integer>1086324736</integer>
+											<integer>1073741824</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1530,11 +1530,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1117782016</integer>
+											<integer>1117257728</integer>
 											<key>7</key>
 											<integer>1066192077</integer>
 											<key>8</key>
-											<integer>1097859072</integer>
+											<integer>1096810496</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1548,9 +1548,9 @@
 											<key>6</key>
 											<integer>1128792064</integer>
 											<key>7</key>
-											<integer>1059481190</integer>
+											<integer>1060320051</integer>
 											<key>8</key>
-											<integer>1086324736</integer>
+											<integer>1073741824</integer>
 										</dict>
 									</array>
 								</dict>
@@ -1826,7 +1826,7 @@
 									<key>7</key>
 									<integer>0</integer>
 									<key>3</key>
-									<integer>-1110651699</integer>
+									<integer>-1077936128</integer>
 									<key>8</key>
 									<integer>0</integer>
 									<key>4</key>

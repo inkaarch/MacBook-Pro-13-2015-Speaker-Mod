@@ -134,7 +134,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1110966272</integer>
+											<integer>1108869120</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -150,7 +150,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1110966272</integer>
+											<integer>1108869120</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -392,7 +392,7 @@
 									<key>18</key>
 									<integer>1</integer>
 									<key>10</key>
-									<integer>1119748096</integer>
+									<integer>1118437376</integer>
 									<key>19</key>
 									<integer>1</integer>
 									<key>11</key>
@@ -414,9 +414,9 @@
 									<key>14</key>
 									<integer>-1044381696</integer>
 									<key>4</key>
-									<integer>-1044381696</integer>
+									<integer>-1043333120</integer>
 									<key>5</key>
-									<integer>1088421888</integer>
+									<integer>1091567616</integer>
 									<key>15</key>
 									<integer>1086324736</integer>
 									<key>6</key>
@@ -430,7 +430,7 @@
 									<key>17</key>
 									<integer>1151090688</integer>
 									<key>9</key>
-									<integer>1077936128</integer>
+									<integer>1073741824</integer>
 								</dict>
 								<key>PatchbayInfo</key>
 								<dict>
@@ -663,11 +663,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1123680256</integer>
+											<integer>1121714176</integer>
 											<key>7</key>
-											<integer>1073741824</integer>
+											<integer>1066192077</integer>
 											<key>8</key>
-											<integer>0</integer>
+											<integer>1080033280</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -919,11 +919,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1123680256</integer>
+											<integer>1121714176</integer>
 											<key>7</key>
-											<integer>1073741824</integer>
+											<integer>1066192077</integer>
 											<key>8</key>
-											<integer>0</integer>
+											<integer>1080033280</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1404,9 +1404,9 @@
 											<key>6</key>
 											<integer>1118044160</integer>
 											<key>7</key>
-											<integer>1065772646</integer>
+											<integer>1065353216</integer>
 											<key>8</key>
-											<integer>1093664768</integer>
+											<integer>1099169792</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1420,9 +1420,9 @@
 											<key>6</key>
 											<integer>1125187584</integer>
 											<key>7</key>
-											<integer>1063675494</integer>
+											<integer>1062836634</integer>
 											<key>8</key>
-											<integer>1080033280</integer>
+											<integer>1085276160</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1484,9 +1484,9 @@
 											<key>6</key>
 											<integer>1118044160</integer>
 											<key>7</key>
-											<integer>1065772646</integer>
+											<integer>1065353216</integer>
 											<key>8</key>
-											<integer>1093664768</integer>
+											<integer>1099169792</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1500,9 +1500,9 @@
 											<key>6</key>
 											<integer>1125187584</integer>
 											<key>7</key>
-											<integer>1063675494</integer>
+											<integer>1062836634</integer>
 											<key>8</key>
-											<integer>1080033280</integer>
+											<integer>1085276160</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -1794,7 +1794,7 @@
 									<key>7</key>
 									<integer>0</integer>
 									<key>3</key>
-									<integer>-1075419546</integer>
+									<integer>-1077936128</integer>
 									<key>8</key>
 									<integer>0</integer>
 									<key>4</key>
